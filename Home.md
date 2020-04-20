@@ -27,13 +27,15 @@ As we see below we have a Access Violation using a PDF crash file with the MuPDF
 ![MuPDF Crash Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/AV-MuPDF.jpg)
 
 
-The batch file is labeled "run.bat", the batch file has a sleep command and calls "CDB.exe" with the application of your choosing along with Seed files.
+The batch file is labeled "run.bat", the batch file has a sleep command and calls "CDB.exe" with the application of your choosing along with Seed files. We will need to choose an output location for the dump file as well. The batch file will call each seed file in the directory we choose and execute the application we used on the command line with that seed file saving the output to output.dmp or a file name of your choosing.
 
 
 ![run.bat Example](https://github.com/jstigerwalt/SeedStrip/blob/master/img/run.bat-example.jpg)
 
 
-Here we go over the output dump file and showing a crash example&nbsp;
+As we see below we now have the dump file and the batch file saved the output for us to use. I am just showing the same access violation as shown above for reference. We had over 10+ pdf files, so if each file was a crash we should see about 10+ crash logs stored in the output dump file.
+
+
 ![Run.bat Output Dump](https://github.com/jstigerwalt/SeedStrip/blob/master/img/output-dump.jpg)
 
 
