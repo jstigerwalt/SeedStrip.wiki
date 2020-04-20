@@ -9,7 +9,15 @@ These scripts are Windows based since my fuzzing targets are mostly Windows Appl
 * **Search.pl/exe**        - Searches the Dump file produced from Run.bat, helps speed up the bug search
 
 
+In the example shown below are seed files that currently crash MuPDF Reader. These are crash files that were found using various methods of fuzzing. Usually I have a bunch of crash files that I will work with at one time. The types of crashes vary from First Chance Access Violations, to full blown crashes (2nd Chance), to CPP crashes with Kernel32.
+
+
 ![Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedFiles.jpg)
+
+
+The goal was to make this process faster in discovering exploitable bugs in crash files by splitting seeds and automating Windbg to produce a dump file of all the output from CDB.exe. Shown below we s
+
+
 ![MuPDF Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/Windgb-MuPDF.jpg)
 ![MuPDF Crash Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/AV-MuPDF.jpg)
 
