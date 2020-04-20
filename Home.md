@@ -1,4 +1,4 @@
-SeedStrip wiki!
+# SeedStrip wiki!
 
 This will be a walkthrough of the tools I have used to take apart a crash from an application like a PDF Reader. I am posting my custom scripts for public download. At this point in time, I have uploaded 3 scripts I use often.
 
@@ -7,4 +7,6 @@ These scripts are Windows based since my fuzzing targets are mostly Windows Appl
 * Run.bat              <- This uses CDB.exe to automate the use of Windbg and saves output to file
 * SeedStrip.pl/exe     <- Compares Seed files and pulls out "Single" byte changes into new seed files
 * Search.pl/exe        <- Searches the Dump file produced from Run.bat, helps speed up the bug search
+
+
 
