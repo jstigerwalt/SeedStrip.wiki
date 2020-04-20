@@ -21,13 +21,15 @@ The goal was to make this process faster in discovering exploitable bugs in cras
 ![MuPDF Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/Windgb-MuPDF.jpg)
 
 
-As we see below we have a Access Violation using a PDF crash file with the MuPDF Application. 
+As we see below we have a Access Violation using a PDF crash file with the MuPDF Application. Next we are going to automate running all of the seed crash files using CDB.exe with a batch file that I have made. 
 
 
 ![MuPDF Crash Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/AV-MuPDF.jpg)
 
 
-Here we talk about Run.bat and what it does
+The batch file is labeled "run.bat", the batch file has a sleep command and calls "CDB.exe" with the application of your choosing along with Seed files.
+
+
 ![run.bat Example](https://github.com/jstigerwalt/SeedStrip/blob/master/img/run.bat-example.jpg)
 
 
