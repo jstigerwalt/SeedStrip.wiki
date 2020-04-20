@@ -4,9 +4,9 @@ This will be a walkthrough of the tools I have used to take apart a crash from a
 
 These scripts are Windows based since my fuzzing targets are mostly Windows Applications at this point or the OS itself. The SeedStrip Script will work on Mac or Linux as well. 
 
-* Run.bat              <- This uses CDB.exe to automate the use of Windbg and saves output to file
-* SeedStrip.pl/exe     <- Compares Seed files and pulls out "Single" byte changes into new seed files
-* Search.pl/exe        <- Searches the Dump file produced from Run.bat, helps speed up the bug search
+* **Run.bat**              - This uses CDB.exe to automate the use of Windbg and saves output to file
+* **SeedStrip.pl/exe**     - Compares Seed files and pulls out "Single" byte changes into new seed files
+* **Search.pl/exe**        - Searches the Dump file produced from Run.bat, helps speed up the bug search
 
 
 
