@@ -8,5 +8,7 @@ These scripts are Windows based since my fuzzing targets are mostly Windows Appl
 * **SeedStrip.pl/exe**     - Compares Seed files and pulls out "Single" byte changes into new seed files
 * **Search.pl/exe**        - Searches the Dump file produced from Run.bat, helps speed up the bug search
 
+[010-Comapre](https://github.com/jstigerwalt/SeedStrip/blob/master/img/010-compare.jpg)
+
 
 
