@@ -8,7 +8,13 @@ These scripts are Windows based since my fuzzing targets are mostly Windows Appl
 * **SeedStrip.pl/exe**     - Compares Seed files and pulls out "Single" byte changes into new seed files
 * **Search.pl/exe**        - Searches the Dump file produced from Run.bat, helps speed up the bug search
 
-![alt text](https://github.com/jstigerwalt/SeedStrip/blob/master/img/010-compare.jpg)
-
+![010 Seed Compare](https://github.com/jstigerwalt/SeedStrip/blob/master/img/010-compare.jpg)
+![Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedFiles.jpg)
+![MuPDF Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/Windgb-MuPDF.jpg)
+![MuPDF Crash Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/AV-MuPDF.jpg)
+Here we talk about Run.bat and what it does
+![run.bat Example](https://github.com/jstigerwalt/SeedStrip/blob/master/img/run.bat-example.jpg)
+Here we go over the output dump file and showing a crash example
+![Run.bat Output Dump](https://github.com/jstigerwalt/SeedStrip/blob/master/img/output-dump.jpg)
 
 
