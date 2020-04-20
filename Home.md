@@ -72,4 +72,5 @@ Once we have the generated seed files, I usually start with the lowest offset an
 ![SeedStrip 010 Compare Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-010-Compare.jpg)
 
 
+At this point we can now run all of the seed files through the "run.bat" which will produce an output dump using CDB. Once this is done we can move onto using the search script to pull out text and make our job easy looking for specific crashes. 
 
