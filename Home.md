@@ -15,10 +15,15 @@ In the example shown below are seed files that currently crash MuPDF Reader. The
 ![Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedFiles.jpg)
 
 
-The goal was to make this process faster in discovering exploitable bugs in crash files by splitting seeds and automating Windbg to produce a dump file of all the output from CDB.exe. Shown below we s
+The goal was to make this process faster in discovering exploitable bugs in crash files by splitting seeds and automating Windbg to produce a dump file of all the output from CDB.exe. Shown below we will see MuPDF Reader being loaded into Windbg with a seed file that produces a access violation. 
 
 
 ![MuPDF Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/Windgb-MuPDF.jpg)
+
+
+As we see below we have a Access Violation using a PDF crash file with the MuPDF Application. 
+
+
 ![MuPDF Crash Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/AV-MuPDF.jpg)
 
 
