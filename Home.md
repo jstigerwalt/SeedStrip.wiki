@@ -12,9 +12,9 @@ These scripts are Windows based since my fuzzing targets are mostly Windows Appl
 ![Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedFiles.jpg)
 ![MuPDF Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/Windgb-MuPDF.jpg)
 ![MuPDF Crash Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/AV-MuPDF.jpg)
-Here we talk about Run.bat and what it does
+Here we talk about Run.bat and what it does\
 ![run.bat Example](https://github.com/jstigerwalt/SeedStrip/blob/master/img/run.bat-example.jpg)
-Here we go over the output dump file and showing a crash example
+Here we go over the output dump file and showing a crash example\
 ![Run.bat Output Dump](https://github.com/jstigerwalt/SeedStrip/blob/master/img/output-dump.jpg)
 
 
