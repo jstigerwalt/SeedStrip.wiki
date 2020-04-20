@@ -59,6 +59,10 @@ I needed a way to speed up the single byte difference testing. This is where See
 Above we can see SeedStrip needs to take multiple options. These are listed on the Github code page or check out the SeedStrip wiki page for details on this. We enter the corpus file (original seed file) and the crash file, along with output directory and output extension. Just a side not the 2 files should be the same length or there could be cutoffs, so if they are not you will need to pad them. 
 
 
+Once we have the correct parameters we can see the SeedStrip output for each change a seed file is created. The file naming is the byte offset+random number plus your extension.
+
+
+
 ![SeedStrip Program Output](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-Output.jpg)
 
 
@@ -66,4 +70,6 @@ Above we can see SeedStrip needs to take multiple options. These are listed on t
 
 
 ![SeedStrip 010 Compare Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-010-Compare.jpg)
+
+
 
