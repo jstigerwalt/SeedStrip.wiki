@@ -66,7 +66,7 @@ Once we have the correct parameters we can see the SeedStrip output for each cha
 ![SeedStrip Program Output](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-Output.jpg)
 
 
-Once we have the generated seed files, I usually start with the lowest offset and work my way up. 
+Once we have the generated seed files, I usually start with the lowest offset and work my way up. Below we can see 010 Editor showing the differences in the original seed file compared to the generated one. 
 
 
 ![SeedStrip 010 Compare Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-010-Compare.jpg)
