@@ -8,7 +8,7 @@ These scripts are Windows based since my fuzzing targets are mostly Windows Appl
 * **SeedStrip.pl/exe**     - Compares Seed files and pulls out "Single" byte changes into new seed files
 * **Search.pl/exe**        - Searches the Dump file produced from Run.bat, helps speed up the bug search
 
-![010 Seed Compare](https://github.com/jstigerwalt/SeedStrip/blob/master/img/010-compare.jpg)
+
 ![Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedFiles.jpg)
 ![MuPDF Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/Windgb-MuPDF.jpg)
 ![MuPDF Crash Windbg](https://github.com/jstigerwalt/SeedStrip/blob/master/img/AV-MuPDF.jpg)
@@ -23,6 +23,13 @@ Here we go over the output dump file and showing a crash example&nbsp;
 
 
 Since we have a crash, now I will usually move onto determining where in the crash file the crash is occurring and can I control the crash. My goal is to build an exploit and publish my work. I know others just submit crashes and stop here. Moving on we know there is usually more than one change in the crash file at this time from the fuzzer so we need to determine whats making this crash. We could reverse the program with the seed file as input and try to determine if we can find where the crash is coming from or we can try from the crash file itself. Both methods work well, I seem to have better luck with the crash file method which is what we will use here.
+
+![010 Seed Compare](https://github.com/jstigerwalt/SeedStrip/blob/master/img/010-compare.jpg)
+
+
+As shown above I am usually given a file with many changes from my original seed file that I submitted. I am using 010 Editor which works great for file comparing.
+
+
 ![SeedStrip Example](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-Example1.jpg)
 ![SeedStrip Program Output](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-Output.jpg)
 ![SeedStrip 010 Compare Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-010-Compare.jpg)
