@@ -48,10 +48,17 @@ Moving on we know there is usually more than one change in the crash file at thi
 ![010 Seed Compare](https://github.com/jstigerwalt/SeedStrip/blob/master/img/010-compare.jpg)
 
 
-As shown above I am usually given a file with many changes from my original seed file that I submitted. I am using 010 Editor which works great for file comparing.
+As shown above I am usually given a file with many changes from my original seed file that I submitted. I am using 010 Editor which works great for file comparing. As shown above we see there are many differences shown in 010 Editor when comparing the original seed file to the crash seed file. 
+
+I needed a way to speed up the single byte difference testing. This is where SeedStrip came into play. The script will take 2 files (Original Seed and Crash Seed) and compare them, once the compare values are saved we extract each change into a new seed file looking for the crash of a different crash. Using this method I have found 100's if not 1000's of crashes this way.
 
 
 ![SeedStrip Example](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-Example1.jpg)
+
+
+
+
+
 ![SeedStrip Program Output](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-Output.jpg)
 ![SeedStrip 010 Compare Seed Files](https://github.com/jstigerwalt/SeedStrip/blob/master/img/SeedStrip-010-Compare.jpg)
 
