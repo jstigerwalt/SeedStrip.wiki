@@ -39,7 +39,7 @@ As we see below we now have the dump file and the batch file saved the output fo
 ![Run.bat Output Dump](https://github.com/jstigerwalt/SeedStrip/blob/master/img/output-dump.jpg)
 
 
-Since we have a crash, now I will usually move onto determining where in the crash file the crash is occurring and can I control the crash. My goal is to build an exploit and publish my work. I know others just submit crashes and stop here. 
+Since we have multiple crashes, now I will usually move onto determining where in the crash file the crash is occurring and can I control the crash. My goal is to build an exploit and publish my work. I know others just submit crashes and stop here. I will just pick a crash that looks exploitable, this can be determined many different ways.
 
 
 
